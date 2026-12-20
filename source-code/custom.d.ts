@@ -1,6 +1,18 @@
 declare module "*.png"
 declare module "*.jpg"
 declare module "*.mp4"
+declare module "url:*.png" {
+  const url: string
+  export default url
+}
+declare module "url:*.jpg" {
+  const url: string
+  export default url
+}
+declare module "url:*.mp4" {
+  const url: string
+  export default url
+}
 
 interface Elem
   extends React.DetailedHTMLProps<

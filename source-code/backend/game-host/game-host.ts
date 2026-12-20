@@ -16,7 +16,8 @@ export class GameHost {
 
   constructor(webSocketServer: Server) {
     webSocketServer.on("connection", (socket: Socket) => {
-      console.log("A client connected to the websocket server")
+      console.log("✅ A new client has connected to the WebSocket server")
+
       socket.on("connectToHost", ({ name, id }) => {
         if (this.i.connectingClientIsValid(name, id)) {
           const connectedClient: ConnectedClient = { name, id, socket }
